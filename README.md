@@ -1,10 +1,5 @@
 # Task 9 — Concurrency: Parallel algorithm and shared state & Producer-Consumer
 
-Лабораторна робота з дисципліни «Мова програмування Java» (КПІ ім. Ігоря Сікорського, ФІОТ, кафедра ІПІ).
-Виконав: Гуменюк Андрій, ІП-41.
-
-Проєкт складається з двох незалежних завдань.
-
 ## Task 1. Переказ коштів (Parallel algorithm and shared state)
 
 Реалізація методу `Bank.transfer(Account from, Account to, int amount)`, який емулює блок `atomic` і безпечно працює в багатопотоковому середовищі.
